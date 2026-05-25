@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhagya & Kallesh Anniversary</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3,#fad0c4);
+    overflow-x:hidden;
+    color:white;
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 20px;
+    position:relative;
+}
+
+.title{
+    font-size:70px;
+    font-family:'Dancing Script',cursive;
+    animation:fadeIn 2s ease;
+    text-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.subtitle{
+    font-size:24px;
+    margin-top:10px;
+    opacity:0.95;
+}
+
+.names{
+    margin-top:25px;
+    font-size:48px;
+    font-weight:700;
+    color:#fff6d5;
+    text-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.heart{
+    font-size:80px;
+    margin:25px 0;
+    animation:heartbeat 1s infinite;
+}
+
+.main-photo{
+    width:340px;
+    height:340px;
+    border-radius:30px;
+    overflow:hidden;
+    border:7px solid rgba(255,255,255,0.9);
+    box-shadow:0 15px 40px rgba(0,0,0,0.35);
+    margin-top:25px;
+}
+
+.main-photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.message-box{
+    max-width:900px;
+    margin-top:40px;
+    padding:35px;
+    border-radius:30px;
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(12px);
+    line-height:2;
+    font-size:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.gallery-title{
+    margin-top:50px;
+    font-size:35px;
+    font-family:'Dancing Script',cursive;
+}
+
+.gallery{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:25px;
+}
+
+.gallery img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:25px;
+    border:5px solid white;
+    transition:0.4s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+
+.gallery img:hover{
+    transform:scale(1.08) rotate(2deg);
+}
+
+.footer{
+    margin-top:60px;
+    font-size:20px;
+    opacity:0.95;
+}
+
+.floating-hearts span{
+    position:absolute;
+    color:white;
+    font-size:28px;
+    animation:float 8s linear infinite;
+}
+
+.sparkles span{
+    position:absolute;
+    color:#fff9c4;
+    font-size:18px;
+    animation:twinkle 4s infinite;
+}
+
+@keyframes heartbeat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120px);
+        opacity:0;
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes twinkle{
+    0%{opacity:0.2; transform:scale(1);}
+    50%{opacity:1; transform:scale(1.5);}
+    100%{opacity:0.2; transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+.title{
+    font-size:50px;
+}
+
+.names{
+    font-size:36px;
+}
+
+.main-photo{
+    width:280px;
+    height:280px;
+}
+
+.gallery img{
+    width:150px;
+    height:150px;
+}
+
+.message-box{
+    font-size:17px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio autoplay loop muted id="bgMusic">
+    <source src="./song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.addEventListener("click", () => {
+    const music = document.getElementById("bgMusic");
+    music.muted = false;
+    music.play();
+}, { once: true });
+</script>
+
+<!-- FLOATING HEARTS -->
+<div class="floating-hearts">
+    <span style="left:5%; animation-delay:0s;">❤</span>
+    <span style="left:18%; animation-delay:2s;">❤</span>
+    <span style="left:35%; animation-delay:4s;">❤</span>
+    <span style="left:52%; animation-delay:1s;">❤</span>
+    <span style="left:70%; animation-delay:3s;">❤</span>
+    <span style="left:88%; animation-delay:5s;">❤</span>
+</div>
+
+<!-- SPARKLES -->
+<div class="sparkles">
+    <span style="top:10%; left:15%;">✨</span>
+    <span style="top:20%; left:75%;">✨</span>
+    <span style="top:40%; left:25%;">✨</span>
+    <span style="top:60%; left:80%;">✨</span>
+    <span style="top:75%; left:10%;">✨</span>
+</div>
+
+<div class="container">
+
+    <h1 class="title">Happy Anniversary</h1>
+
+    <p class="subtitle">
+        A Beautiful Journey of Love & Togetherness
+    </p>
+
+    <div class="heart">❤</div>
+
+    <div class="names">	
+        Bhagya & Kallesh
+    </div>
+
+    <!-- MAIN PHOTO -->
+    <div class="main-photo">
+
+        <img src="C:\Users\Bhagya\OneDrive\Pictures/tanush.jpeg" alt="Main Photo">
+
+    </div>
+
+    <!-- MESSAGE -->
+    <div class="message-box">
+
+        Dear Mom & Dad,<br><br>
+
+        Your love, care and support have built a beautiful family filled with happiness and memories.
+        Watching your journey together inspires everyone around you.
+
+        <br><br>
+
+        May your bond continue to shine forever with love, laughter and endless joy.
+
+        <br><br>
+
+        ❤️ Happy Anniversary ❤️
+
+    </div>
+
+    <!-- GALLERY -->
+    <h2 class="gallery-title">Beautiful Memories</h2>
+
+    <div class="gallery">
+
+        <img src="C:\Users\Bhagya\OneDrive\Pictures/anusha.jpeg" alt="">
+        <img src="C:\Users\Bhagya\OneDrive\Pictures/bhagya.jpeg" alt="">
+        <img src="C:\Users\Bhagya\OneDrive\Pictures/kallesh.jpeg" alt="">
+        <img src="C:\Users\Bhagya\OneDrive\Pictures/tanush2.jpeg" alt="">
+        <img src="C:\Users\Bhagya\OneDrive\Pictures/anusha2.jpeg" alt="">
+
+    </div>
+
+    <div class="footer">
+        Made with ❤️ by Tanush
+    </div>
+
+</div>
+
+</body>
+</html>
